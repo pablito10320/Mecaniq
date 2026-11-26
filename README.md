@@ -18,8 +18,8 @@ Mecaniq is an experimental 2D physics sandbox inspired by Algodoo, designed to b
 - Scene saving and loading
 
 ## Screenshots
+<img width="1920" height="1080" alt="Captura de pantalla_20261126_161804" src="https://github.com/user-attachments/assets/09e746e1-36c0-4ab9-8eb5-0681c0705c3f" />
 
-Screenshots coming soon!
 
 ## Requirements
 
