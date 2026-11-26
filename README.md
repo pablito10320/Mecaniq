@@ -32,7 +32,7 @@ Screenshots coming soon!
 Clone the repository:
 
 ```bash
-git clone https://github.com/USERNAME/mecaniq.git
+git clone https://github.com/pablito10320/Mecaniq.git
 cd mecaniq
 ```
 
@@ -46,7 +46,7 @@ source .venv/bin/activate
 Install dependencies:
 
 ```bash
-pip install pygame-ce pymunk
+pip install -r requirements.txt
 ```
 
 Run Mecaniq:
