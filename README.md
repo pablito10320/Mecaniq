@@ -68,3 +68,13 @@ Mecaniq is currently under active development. Features, physics behavior, and t
 ## Contributing
 
 Contributions, bug reports, and suggestions are welcome! Feel free to open an issue or submit a pull request.
+
+## Free Software
+
+Mecaniq is free software released under the **GNU General Public License v3.0 or later (GPL-3.0-or-later)**.
+
+You are free to use, study, modify and redistribute Mecaniq under the terms of the license.
+
+Mecaniq believes in software freedom and the right of users to control the software they use.
+
+See the [LICENSE](LICENSE) file for details.
