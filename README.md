@@ -33,7 +33,7 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/pablito10320/Mecaniq.git
-cd mecaniq
+cd Mecaniq
 ```
 
 Create a virtual environment:
