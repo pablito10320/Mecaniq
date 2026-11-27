@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # Copyright (C) 2026 pablito10320
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Mecaniq v0.1.0 - a 2D physics sandbox in the spirit of Algodoo.
+"""Mecaniq v1 - a 2D physics sandbox in the spirit of Algodoo.
 
 Draw shapes, hinge them, weld them, tie them with springs and chains, add
 motors, thrusters, tracers and lasers, then press Space to run the physics.
