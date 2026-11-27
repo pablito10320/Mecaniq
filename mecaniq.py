@@ -28,7 +28,7 @@ from pygame import gfxdraw
 # Constants
 # -----------------------------------------------------------------------------
 APP_NAME = "Mecaniq"
-APP_VERSION = "0.1.0"
+APP_VERSION = "FINAL"
 
 # World units are centimetres (1 m = 100 units).  Masses are in kg, densities in
 # kg/m^2 (the world is 2D), gravity in m/s^2.
