@@ -1,55 +1,62 @@
+
 # Mecaniq
 
-A native 2D physics sandbox for Linux.
-
-Mecaniq is an experimental 2D physics sandbox inspired by Algodoo, designed to bring interactive physics simulations and mechanical creations to Linux without requiring Wine.
+Mecaniq is a native 2D physics sandbox for Linux, inspired by Algodoo. Create mechanical systems, experiment with physics, and build interactive simulations without needing Wine.
 
 ## Features
 
-- 2D physics simulation
-- Gears and mechanical systems
-- Motorized gears with adjustable RPM, torque, and direction
-- Chains and springs
-- Independent hinges and joints
-- Custom materials and physical properties
+- 2D rigid-body physics simulation
+- Gears, including hollow/internal gears
+- Motorized gears with adjustable speed, torque, and direction
+- Hinges, pins, welds, and springs
+- Chains that can connect to objects and form closed loops
 - Circles, polygons, and drawing tools
 - Object cutting and manipulation
-- Customizable environments
+- Custom materials and physical properties
+- Adjustable simulation environments
 - Scene saving and loading
+- Undo and redo
 
-## Screenshots
-<img width="1920" height="1080" alt="Captura de pantalla_20261126_161804" src="https://github.com/user-attachments/assets/09e746e1-36c0-4ab9-8eb5-0681c0705c3f" />
+## Screenshot
 
+<img width="1920" height="1080" alt="Mecaniq screenshot" src="https://github.com/user-attachments/assets/09e746e1-36c0-4ab9-8eb5-0681c0705c3f" />
 
 ## Requirements
 
+- Linux
 - Python 3
-- Pygame-ce
-- Pymunk
+- pygame-ce 2.5.8 or newer
+- Pymunk 7.2 or newer
 
-## Installation
+## Download
 
-Clone the repository:
+To get the latest version, open the repository's **Code** menu and select **Download ZIP**.
+
+You can also clone the repository:
 
 ```bash
 git clone https://github.com/pablito10320/Mecaniq.git
 cd Mecaniq
 ```
 
-Create a virtual environment:
+## Installation
+
+It is recommended to use a virtual environment:
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
 ```
 
-Install dependencies:
+Install the required dependencies:
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
-Run Mecaniq:
+## Run
+
+From the project directory, run:
 
 ```bash
 python mecaniq.py
@@ -57,24 +64,20 @@ python mecaniq.py
 
 ## Technology
 
-- **Python:** Main programming language
-- **Pygame-ce:** Graphical interface and rendering
-- **Pymunk:** Physics simulation
+- **Python** — application logic
+- **pygame-ce** — window, interface, and rendering
+- **Pymunk** — 2D physics simulation
 
 ## Project Status
 
-Mecaniq is currently under active development. Features, physics behavior, and the interface may change between versions.
+This repository contains the current version of Mecaniq. The source code is distributed directly through the repository; use **Code → Download ZIP** to download it. No separate installer or prebuilt executable is currently provided.
 
 ## Contributing
 
-Contributions, bug reports, and suggestions are welcome! Feel free to open an issue or submit a pull request.
+Bug reports, suggestions, and contributions are welcome. Open an issue to report a problem or discuss an improvement, or submit a pull request.
 
-## Free Software
+## License
 
-Mecaniq is free software released under the **GNU General Public License v3.0 or later (GPL-3.0-or-later)**.
+Mecaniq is free software distributed under the **GNU General Public License v3.0 or later (GPL-3.0-or-later)**.
 
-You are free to use, study, modify and redistribute Mecaniq under the terms of the license.
-
-Mecaniq believes in software freedom and the right of users to control the software they use.
-
-See the [LICENSE](LICENSE) file for details.
+You may use, study, modify, and redistribute the software under the terms of the license. See [LICENSE](LICENSE) for the full license text.
